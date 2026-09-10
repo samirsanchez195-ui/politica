@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma Operativa & Estratégica - Caso Sergio Zúñiga (Pitalito)</title>
+  
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Executive Navbar -->
+  <header class="navbar">
+    <div class="brand-block">
+      <div class="brand-badge">SZ</div>
+      <div class="brand-info">
+        <h1>Plataforma Operativa & Estratégica de Inteligencia</h1>
+        <p>Caso Sergio Zúñiga • Pitalito, Huila • Plan de Acción Integral & KPIs</p>
+      </div>
+    </div>
+
+    <div class="nav-controls">
+      <span class="confidential-pill">Documento Operativo Reservado</span>
+      <div class="search-field">
+        <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-input" placeholder="Buscar etapa, KPI, regla, actor...">
+      </div>
+      <button class="btn-exec" onclick="exportReport()">
+        Exportar Reporte
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+
+    <!-- Section 1: Resumen Ejecutivo / Diagnóstico & Respuesta -->
+    <section class="summary-grid">
+      <!-- Problema Central -->
+      <div class="card-exec problem-border">
+        <div>
+          <div class="card-tag-header problem">Diagnóstico del Problema Central (Punto de Partida)</div>
+          <h3 class="card-title-exec">Asociación Indirecta & Desinformación Electoral</h3>
+          <div class="card-text-exec">
+            <p>
+              <strong>Sergio Zúñiga</strong> está siendo arrastrado por la <strong>asociación indirecta</strong> con la alcaldía de <strong>Yider Luna</strong> (desinformación electoral + problema de contratación del hospital).
+            </p>
+            <p style="margin-top: 8px;">
+              Esto está dañando su percepción, aceptación y llamado al voto en el municipio de Pitalito.
+            </p>
+          </div>
+        </div>
+        <div class="card-callout-exec">
+          Impacto Operativo: Deterioro en la intención de voto y desgaste reputacional inmerecido.
+        </div>
+      </div>
+
+      <!-- Respuesta Estratégica -->
+      <div class="card-exec strategy-border">
+        <div>
+          <div class="card-tag-header strategy">Respuesta Estratégica & Directriz Operativa</div>
+          <h3 class="card-title-exec">Ingeniería Social Ética & Desvío de Atención Pública</h3>
+          <div class="card-text-exec">
+            <p>
+              Implementación de <strong>Ingeniería social ética</strong> combinada con el <strong>desvío sistemático de la atención pública</strong>.
+            </p>
+            <p style="margin-top: 8px;">
+              Redireccionar el foco comunicacional hacia las debilidades y actos de <strong>otros actores políticos</strong> de Pitalito.
+            </p>
+          </div>
+        </div>
+        <div class="card-callout-exec">
+          Objetivo Operativo: Desvío del foco de Yider/Sergio hacia las debilidades de los demás actores políticos.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Fases Operativas Específicas (NUEVO) -->
+    <section style="margin-bottom: 36px;">
+      <div class="section-header">
+        <div class="section-header-left">
+          <div class="section-label">Estrategia Táctica de Ataque & Distribución</div>
+          <h2>Fases Operativas Específicas</h2>
+          <p>Instrucciones de ejecución para vulnerabilidad de candidatos y guerrilla digital en Pitalito</p>
+        </div>
+      </div>
+
+      <div class="phases-grid">
+        <!-- Fase 1: Vulnerabilidad -->
+        <div class="phase-card" style="border-top: 3px solid var(--red-700);">
+          <div class="phase-title-tag">Fase 1</div>
+          <h3 class="phase-heading">Vulnerabilidad (Ataque a debilidades)</h3>
+          <ul class="phase-list" id="fase1-list">
+            <!-- Injected via JS -->
+          </ul>
+        </div>
+
+        <!-- Fase 2: Distribución -->
+        <div class="phase-card" style="border-top: 3px solid var(--blue-700);">
+          <div class="phase-title-tag">Fase 2</div>
+          <h3 class="phase-heading">Distribución & Guerrilla Digital</h3>
+          <ul class="phase-list" id="fase2-list">
+            <!-- Injected via JS -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Resultado Esperado y KPIs (NUEVO) -->
+    <section class="kpis-table-card">
+      <div class="section-header">
+        <div class="section-header-left">
+          <div class="section-label">Medición de Impacto</div>
+          <h2>Resultado Esperado y KPIs</h2>
+          <p>Métricas orientativas para medir la efectividad del desvío de atención y posicionamiento</p>
+        </div>
+      </div>
+
+      <table class="exec-table">
+        <thead>
+          <tr>
+            <th>KPI</th>
+            <th>Descripción</th>
+            <th>Meta Orientativa</th>
+          </tr>
+        </thead>
+        <tbody id="kpis-tbody">
+          <!-- Injected via JS -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section 4: Lógica de Retroalimentación Adaptada (NUEVO) -->
+    <section style="margin-bottom: 36px;">
+      <div class="section-header">
+        <div class="section-header-left">
+          <div class="section-label">Control Dinámico</div>
+          <h2>Lógica de Retroalimentación (Adaptada)</h2>
+          <p>Reglas de ajuste de estrategia en tiempo real según el comportamiento del electorado y contrincantes</p>
+        </div>
+      </div>
+
+      <div class="feedback-grid" id="feedback-container">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+    <!-- Section 5: Perfiles Políticos & Matriz Narrativa -->
+    <section style="margin-bottom: 36px;">
+      <div class="section-header">
+        <div class="section-header-left">
+          <div class="section-label">Análisis de Competidores</div>
+          <h2>Perfiles Políticos & Matriz de Desviación</h2>
+          <p>Diagnóstico individual y estrategia de exposición de debilidades de José Ricardo Cruz, Sandra Hernández y Yider Luna</p>
+        </div>
+      </div>
+
+      <div class="profiles-grid" id="profiles-container">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+    <!-- Section 6: Sistema Adaptado (Las 7 Etapas Integrales) -->
+    <section class="stages-wrapper">
+      <div class="section-header">
+        <div class="section-header-left">
+          <div class="section-label">Matriz Operativa de Ejecución</div>
+          <h2>Sistema Adaptado (Versión Sergio) — 7 Etapas Integrales</h2>
+          <p>Desglose puntual y exhaustivo de cada etapa del sistema adaptado</p>
+        </div>
+      </div>
+
+      <div class="stage-card-grid" id="stages-container">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Drawer Overlay for Stage Technical Breakdown -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeDrawer()">
+    <div class="modal-drawer" onclick="event.stopPropagation()" id="modal-drawer-content">
+      <!-- Injected via JS -->
+    </div>
+  </div>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
